@@ -23403,17 +23403,17 @@
         "_FileName": "exedll_win64.bnp",
         "_Versions": [
           {
-            "_VersionNumber": 1057,
-            "_FileSize": 108434187,
-            "_7ZFileSize": 25141788,
-            "_FileTime": 1797375295,
-            "_PatchSize": 25527611,
+            "_VersionNumber": 1058,
+            "_FileSize": 108437968,
+            "_7ZFileSize": 25139630,
+            "_FileTime": 1797436554,
+            "_PatchSize": 25529366,
             "_HashKey": [
-              3346131429,
-              950876462,
-              3801691949,
-              1958302598,
-              2188800185
+              3563908926,
+              1292410252,
+              2315273236,
+              3667688728,
+              2120750850
             ]
           }
         ]
@@ -23661,17 +23661,17 @@
         "_FileName": "exedll_linux64.bnp",
         "_Versions": [
           {
-            "_VersionNumber": 1057,
-            "_FileSize": 105294055,
-            "_7ZFileSize": 28574933,
-            "_FileTime": 1797375292,
-            "_PatchSize": 32283878,
+            "_VersionNumber": 1058,
+            "_FileSize": 940472804,
+            "_7ZFileSize": 210088337,
+            "_FileTime": 1797436548,
+            "_PatchSize": 354800560,
             "_HashKey": [
-              3303079147,
-              1478257926,
-              3259926927,
-              671297065,
-              2748266292
+              2503088865,
+              2137110168,
+              2135899310,
+              390007923,
+              1239713323
             ]
           }
         ]
@@ -23891,17 +23891,17 @@
         "_FileName": "exedll_osx.bnp",
         "_Versions": [
           {
-            "_VersionNumber": 1057,
-            "_FileSize": 43117882,
-            "_7ZFileSize": 42801905,
-            "_FileTime": 1797375293,
-            "_PatchSize": 40277572,
+            "_VersionNumber": 1058,
+            "_FileSize": 43118876,
+            "_7ZFileSize": 42768887,
+            "_FileTime": 1797436553,
+            "_PatchSize": 40257406,
             "_HashKey": [
-              1489259456,
-              4033272630,
-              968695129,
-              65478649,
-              100674514
+              2989320931,
+              2311737388,
+              1776738772,
+              2504205589,
+              1573391816
             ]
           }
         ]
