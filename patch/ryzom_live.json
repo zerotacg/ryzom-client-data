@@ -23487,17 +23487,17 @@
         "_FileName": "exedll_win64.bnp",
         "_Versions": [
           {
-            "_VersionNumber": 1067,
-            "_FileSize": 102834124,
-            "_7ZFileSize": 22851410,
-            "_FileTime": 1797839100,
-            "_PatchSize": 30978283,
+            "_VersionNumber": 1068,
+            "_FileSize": 102834126,
+            "_7ZFileSize": 22847680,
+            "_FileTime": 1797883199,
+            "_PatchSize": 30978189,
             "_HashKey": [
-              2953896573,
-              3456614613,
-              1876729929,
-              2856529911,
-              3087108728
+              3231325073,
+              4239105359,
+              3503275820,
+              1640510561,
+              1172563320
             ]
           }
         ]
@@ -23623,17 +23623,17 @@
         "_FileName": "exedll_win32.bnp",
         "_Versions": [
           {
-            "_VersionNumber": 1067,
-            "_FileSize": 47190306,
-            "_7ZFileSize": 13675495,
-            "_FileTime": 1797839099,
-            "_PatchSize": 16594178,
+            "_VersionNumber": 1068,
+            "_FileSize": 92602563,
+            "_7ZFileSize": 21673255,
+            "_FileTime": 1797883198,
+            "_PatchSize": 28759039,
             "_HashKey": [
-              2812014018,
-              2584773909,
-              841981361,
-              510148500,
-              320616545
+              3414379004,
+              837055248,
+              1626471197,
+              2216515519,
+              1732813920
             ]
           }
         ]
@@ -23745,17 +23745,17 @@
         "_FileName": "exedll_linux64.bnp",
         "_Versions": [
           {
-            "_VersionNumber": 1067,
-            "_FileSize": 138636032,
-            "_7ZFileSize": 29948989,
-            "_FileTime": 1797839096,
-            "_PatchSize": 44350865,
+            "_VersionNumber": 1068,
+            "_FileSize": 138643897,
+            "_7ZFileSize": 29943949,
+            "_FileTime": 1797883196,
+            "_PatchSize": 44354447,
             "_HashKey": [
-              308791209,
-              930372926,
-              74134406,
-              313622676,
-              2897526211
+              195786552,
+              2374978151,
+              2941592607,
+              1282902947,
+              1124745198
             ]
           }
         ]
@@ -23975,17 +23975,17 @@
         "_FileName": "exedll_osx.bnp",
         "_Versions": [
           {
-            "_VersionNumber": 1067,
+            "_VersionNumber": 1068,
             "_FileSize": 76194897,
-            "_7ZFileSize": 75409260,
-            "_FileTime": 1797839098,
-            "_PatchSize": 73279714,
+            "_7ZFileSize": 75407498,
+            "_FileTime": 1797883197,
+            "_PatchSize": 73279724,
             "_HashKey": [
-              1377023786,
-              973956499,
-              456027562,
-              1463529495,
-              4115448684
+              4011068105,
+              1404947628,
+              3098610329,
+              3526670766,
+              774544585
             ]
           }
         ]
